@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iced By Amina | Custom Cakes & Cupcakes</title>
+<style>
+    /* Reset & Basic Styles */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Arial', sans-serif; }
+    body { background-color: #fff8f5; color: #333; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* Container */
+    .container { width: 90%; max-width: 1200px; margin: auto; padding: 20px 0; }
+
+    /* Header */
+    header { background-color: #f6e3df; padding: 20px 0; text-align: center; border-bottom: 2px solid #f0c1b8; }
+    header h1 { font-size: 3rem; color: #d95c5c; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; color: #7f4b4b; }
+
+    /* Navigation */
+    nav { display: flex; justify-content: center; gap: 30px; margin: 20px 0; flex-wrap: wrap; }
+    nav a { font-weight: bold; padding: 10px 15px; border-radius: 5px; transition: background 0.3s; }
+    nav a:hover { background-color: #f0c1b8; }
+
+    /* Hero Section */
+    .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 40px 0; }
+    .hero img { width: 100%; max-width: 600px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.2); }
+    .hero h2 { font-size: 2.5rem; margin: 20px 0 10px; color: #d95c5c; }
+    .hero p { font-size: 1.2rem; max-width: 700px; }
+
+    /* Sections */
+    section { padding: 60px 0; }
+    section h2 { font-size: 2rem; text-align: center; margin-bottom: 40px; color: #d95c5c; }
+
+    /* About / Info */
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
+    .info-grid div { background-color: #fff0ed; padding: 20px; border-radius: 15px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+    .info-grid h3 { margin-bottom: 10px; color: #d95c5c; }
+    .info-grid p { font-size: 1rem; }
+
+    /* Gallery */
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .gallery img { border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+    /* Order Form */
+    .order-form { max-width: 600px; margin: auto; background-color: #fff0ed; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.2); }
+    .order-form label { display: block; margin-bottom: 5px; font-weight: bold; color: #7f4b4b; }
+    .order-form input, .order-form textarea, .order-form select { width: 100%; padding: 10px; margin-bottom: 20px; border: 1px solid #d9a9a0; border-radius: 8px; }
+    .order-form button { background-color: #d95c5c; color: white; border: none; padding: 15px 20px; font-size: 1rem; border-radius: 8px; cursor: pointer; transition: background 0.3s; }
+    .order-form button:hover { background-color: #b74c4c; }
+
+    /* Footer */
+    footer { background-color: #f6e3df; padding: 40px 0; text-align: center; border-top: 2px solid #f0c1b8; }
+    footer p { margin: 10px 0; font-size: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Iced By Amina</h1>
+    <p>Custom Cakes, Cupcakes & Desserts for Birthdays, Weddings & Special Events</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#services">Services</a>
+    <a href="#order">Order</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzlduJagb6q_7TWSuHILEbvFVGgTlgyffkl36S0ZWGaa5q3MiCkpIKwlTCpNwavu9FaHulP7LDZbAHjqaarB5B8bdF3LWtBr5r74f2VRAm0e6Q93sF5_n6QH5I15TzzgX5yPjGQdw=w203-h360-k-no" alt="Beautiful custom cake by Iced By Amina">
+    <h2>Delight in Every Bite</h2>
+    <p>Handcrafted, high-quality cakes and cupcakes designed to make your celebrations unforgettable.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <div class="info-grid">
+        <div>
+            <h3>Location</h3>
+            <p>123 Bakery Lane, Toronto, ON</p>
+        </div>
+        <div>
+            <h3>Business Hours</h3>
+            <p>Mon-Fri: 9am - 6pm<br>Sat-Sun: 10am - 4pm</p>
+        </div>
+        <div>
+            <h3>Accessibility</h3>
+            <p>Wheelchair-accessible parking lot</p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="info-grid">
+        <div>
+            <h3>Service Options</h3>
+            <p>Delivery, In-store Pickup, Takeout</p>
+        </div>
+        <div>
+            <h3>Payments Accepted</h3>
+            <p>Debit Cards</p>
+        </div>
+        <div>
+            <h3>Specialty</h3>
+            <p>Custom cake and cupcake designs for all occasions</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwK746yyileCoh8gqroAezRmo7sRstcuoKMe73zDYMjPpqnXXV8Z2B--jPQhnMXW0UA8XgGmW86xe-DWOn5_QrszDh_ebg5dCQf80ILLP8aZnsW3lFx8FVadn7BUIQo6_ct3hvrOQ=w203-h203-k-no" alt="Custom cake 1">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxYbiu33l1_mEcP0V3rv-ZPX6kPBhcCJUPQtxXUxgSanmqpWYxcEBTdK6aAsamI0omJyBs-Bchu0Pmbm1ZI8885hjTfYCxCdGck2ILaeL4oy1s21PC9PYcbQXH1S0FxfYbq7dnvAw=w203-h152-k-no" alt="Custom cake 2">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwYWECQMLOYlhqiFg7g3tEd-awKjb1aChsBkhq0QTRyOdul7LiCim5_O6vw0-0QIBYw070gOKoCfWDeI6Y272oO4WOBaJyCR7fvELszW08AVKdsooM43c9w36TPnBDvDQFUBwk=w203-h360-k-no" alt="Cupcake design 1">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzUjWJ3w3N3NxpusPRf-29fCAMSGmFzJp5CksisKyWBl5Ya2aQZriMa8tZf04CDwyLDecrXvoemX3H1J_eKfFFvHI4ROLOubg9ciWlQet4MkOaZLwfoCu8nvN6ZiNhd-oDDd6Z9=w203-h270-k-no" alt="Cupcake design 2">
+      
+    </div>
+</section>
+
+<section id="order">
+    <h2>Place Your Order</h2>
+    <form class="order-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="cake-type">Type of Cake</label>
+        <select id="cake-type" name="cake-type" required>
+            <option value="">Select an option</option>
+            <option value="birthday">Birthday Cake</option>
+            <option value="wedding">Wedding Cake</option>
+            <option value="custom">Custom Design</option>
+        </select>
+
+        <label for="details">Additional Details / Customization</label>
+        <textarea id="details" name="details" rows="5" placeholder="Add any special instructions"></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="info-grid">
+        <div>
+            <h3>Phone</h3>
+            <p>(123) 456-7890</p>
+        </div>
+        <div>
+            <h3>Address</h3>
+            <p>123 Bakery Lane, Toronto, ON</p>
+        </div>
+        <div>
+            <h3>Social</h3>
+            <p>
+                <a href="https://www.instagram.com/icedbyamina" target="_blank">Instagram</a>
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Iced By Amina | All Rights Reserved</p>
+    <p>123 Bakery Lane, Toronto, ON | (123) 456-7890</p>
+</footer>
+
+</body>
+</html>
